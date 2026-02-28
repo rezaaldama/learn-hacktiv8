@@ -96,25 +96,27 @@
         class="container vh-100 d-flex align-items-center justify-content-center text-center"
       >
         <!-- Form contact us -->
-        <form>
+        <form action="/contact" method="POST">
           <h2 class="mb-4">Contact<span class="text-warning"> us</span></h2>
           <div class="row my-2">
-            <label for="name" class="form-label"></label>
+            <label for="fullname" class="form-label"></label>
             <input
               type="text"
               class="form-control"
               placeholder="Full Name"
-              id="name"
+              id="fullname"
+              name="fullname"
               required
             />
           </div>
           <div class="row my-2">
-            <label for="name" class="form-label"></label>
+            <label for="email" class="form-label"></label>
             <input
               type="email"
               class="form-control"
               placeholder="johndoe@email.com"
               id="email"
+              name="email"
               required
             />
           </div>
@@ -123,6 +125,7 @@
             <textarea
               class="form-control"
               id="message"
+              name="message"
               rows="4"
               placeholder="Message"
               required
@@ -143,9 +146,9 @@
       </p>
     </footer>
 
-    <script>
+    <!-- <script>
       const form = document.querySelector('form');
-      const fullnameInput = document.getElementById('name');
+      const fullnameInput = document.getElementById('fullname');
       const emailInput = document.getElementById('email');
       const message = document.getElementById('message');
 
@@ -153,6 +156,6 @@
         e.preventDefault();
         alert('Message sent!');
       });
-    </script>
+    </script> -->
   </body>
 </html>
